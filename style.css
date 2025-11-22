@@ -1,0 +1,223 @@
+/* --- Estilos de la página de Perfil --- */
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background-color: #f0f4f8; 
+    margin: 0;
+}
+
+/* --- Barra de Navegación --- */
+.navbar {
+    background-color:#000000d2;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%; /* Padding lateral */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-brand {
+    font-weight: 500;
+    margin: 0 auto 0 0;
+    font-size:25px;
+    padding-left: 170px;
+}
+
+/* --- Links de la Barra de navegación --- */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+/* Botón Cerrar Sesion */
+.cerrar-sesion {
+    background-color:#ff40a0; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 20px;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+/* --- Estructura de las columnas --- */
+.main-layout-container {
+    display: grid; /* Define 2 columnas: 1 columna ancha (perfil) y 1 columna estrecha (conexiones) */
+    grid-template-columns: 2fr 1fr; /* son las proporciones para las columnas:  2 partes para la izquierda, 1 parte para la derecha */
+    gap: 60px; /* Espacio entre las columnas */
+    max-width: 1200px;
+    margin: 20px auto; /* Centrar el contenido principal */
+    padding: 0 20px;
+}
+
+/* Asegurar que las columnas tengan padding interno */
+.columna-izquierda, .columna-derecha {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Espacio entre las tarjetas dentro de la columna */
+}
+
+/* --- Estilo general del contenedor --- */
+.card-container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding-bottom: 0;
+}
+
+/* --- Estilos de la Tarjeta de Perfil --- */
+
+.card-header { /* Estilo del borde superior de la tarjeta de Perfil */
+    height: 100px;
+    background-color: #ff40a0;
+}
+
+.profile-content { /* Estilo del contenido de la tarjeta de Perfil */
+    padding: 0 30px 30px; 
+    text-align: left; 
+    position: relative; 
+}
+
+.profile-image-container { /* Estilo del contenedor de la imagen de la tarjeta de Perfil */
+    margin-top: -60px; 
+    margin-bottom: 20px;
+    width: 120px; 
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid white; 
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1); 
+    overflow: hidden;
+}
+
+.profile-image { /* Estilo de la imagen de la tarjeta de Perfil */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-name { /* Estilo del nombre de la tarjeta de Perfil */
+    font-size: 1.8em;
+    font-weight: 700;
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.edit-button { /* Estilo del botón Edit Profile */
+    background: #ff40a0;
+    border: none; /* Quitamos el borde para que se vea como link */
+    color: white; /* Color del link */
+    border-radius: 4px;
+    padding: 8px 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: color 0.2s;
+    box-shadow: 0 3px 6px 0 rgba(0, 0, 0, 0.15);
+}
+
+.edit-button i {
+    margin-right: 4px;
+}
+.edit-button:hover {
+    color: black
+}
+
+/* --- Sección Educación --- */
+.education-card h3 {
+    font-size: 25px;
+    font-weight: 700;
+    text-align: left;
+    padding: 10px 18px 5px;
+    border-bottom: black;
+    margin: 10px;
+}
+
+.education-item {
+    padding: 0 30px 15px 30px;
+    text-align: left;
+}
+
+.school-name { /* Estilo nombre Escuela */
+    font-weight: 700;
+    margin-bottom: 0px;
+}
+
+.dates { /* Estilo de las fechas */
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.details { /* Estilo de los detalles de la certificación */
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* --- Tarjetas de las conexiones (COLUMNA DERECHA) --- */
+.connection-requests-card h3,
+.connections-list-card h3 {
+    /* Mismo estilo de título que Educación */
+    font-size: 1.2em;
+    font-weight: 700;
+    padding: 15px 30px 10px;
+    border-bottom: 1px solid #eee;
+    margin: 0;
+    text-align: left;
+}
+
+/* Estilos de las imágenes pequeñas de las conexiones */
+.imagenes-perfil-mini {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+/* Estilos para Solicitudes de Conexión */
+.request-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    border-bottom: 1px solid #eee;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+}
+
+.actions i {
+    font-size: 1.5em;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* color icono acepta Conexión */
+.accept-icon {
+    color: #00b83d; /* Verde */
+}
+/* color icono rechaza conexión */
+.reject-icon {
+    color: #d63031; /* Rojo */
+}
+
+/* Estilos para Lista de Conexiones */
+.conexiones {
+    display: flex;
+    align-items: center;
+    padding: 10px 30px;
+    font-weight: 500;
+    border-bottom: 1px solid #eee;
+}

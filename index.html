@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Autora del documento -->
+    <meta name="author" content="Macarena Mora Veloso, macarena.mora25@gmail.com">
+    <title>Pagina de Perfil - Macarena Mora Veloso</title>
+
+    <link rel="stylesheet" href="static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Enlazo la biblioteca de Boostrap para poder agregar iconos a mi página -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h3 class="nav-brand">Perfil</h3>
+        <div class="nav-links">
+            <a href="#">Inicio</a>
+            <a href="#">Mi Perfil</a>
+            <a href="#">Encontrar Conexiones</a>
+            <button class="cerrar-sesion">Cerrar Sesión</button>
+        </div>
+    </nav>
+
+    <div class="main-layout-container">
+
+    <div class="columna-izquierda">
+
+    <div class="card-container">
+        <header class="card-header"></header>
+        
+        <div class="profile-content">
+            <div class="profile-image-container">
+                <img src="static/images/IMG_20250929_193001_443~3.jpg" alt="Macarena Mora V." class="profile-image">
+            </div>
+
+            <h2 class="profile-name">Macarena Mora Veloso</h2>
+            <p class="profile-location">Santiago, Chile</p>
+            <p class="profile-roles">
+                Química Analista Senior | Desarrolladora Frontend Trainee|
+            </p>
+            <p class="profile-bio">
+                Analista químico senior en transición al desarrollo frontend. 
+                Cuando no está programando, disfruta explorar la naturaleza, observar aves y sumar kilómetros en el running. 
+                Siempre curiosa y con ganas de aprender cosas nuevas.
+            </p>
+            
+            <button class="edit-button"><i class="bi bi-gear"></i> Edit profile</button> 
+            </div>
+        </div>
+
+        <div class="education-card card-container">
+                <h3>Educación</h3>
+                <div class="education-item">
+                    <p class="school-name">Skillnest - Bootcamp Desarrollo Frontend con Javascript </p>
+                    <p class="dates">Noviembre 2025 - Diciembre 2025</p>
+                    <p class="details">Certificación Desarrolladora Web</p>
+                </div>
+            </div>
+
+        </div><div class="columna-derecha">
+            
+            <div class="connection-requests-card card-container">
+                <h3>Solicitudes de Conexión (2)</h3>
+                <div class="request-item">
+                    <div class="user-info">
+                        <img src="static/images/panchito.jpg" alt="panchito" class="imagenes-perfil-mini">
+                        <span>Panchito</span>
+                    </div>
+                    <div class="actions">
+                        <i class="bi bi-check-circle-fill accept-icon"></i>
+                        <i class="bi bi-x-circle-fill reject-icon"></i>
+                    </div>
+                </div>
+                <div class="request-item">
+                    <div class="user-info">
+                        <img src="static/images/moo.jpg" alt="moo" class="imagenes-perfil-mini">
+                        <span>MoO</span>
+                    </div>
+                    <div class="actions">
+                        <i class="bi bi-check-circle-fill accept-icon"></i>
+                        <i class="bi bi-x-circle-fill reject-icon"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="connections-list-card card-container">
+                <h3>Tus Conexiones (500+)</h3>
+                <div class="conexiones">
+                    <img src="static/images/panchito.jpg" alt="panchito" class="imagenes-perfil-mini">
+                    <span>Panchito</span>
+                </div>
+                <div class="conexiones">
+                    <img src="static/images/moo.jpg" alt="moo" class="imagenes-perfil-mini">
+                    <span>MoO</span>
+                </div>
+                <div class="conexiones">
+                    <img src="static/images/sofia.jpg.jpg" alt="sofia" class="imagenes-perfil-mini">
+                    <span>Sofía</span>
+                </div>
+                <div class="conexiones">
+                    <img src="static/images/simon.jpg.png" alt="simon" class="imagenes-perfil-mini">
+                    <span>Simón</span>
+                </div>
+                <div class="conexiones">
+                    <img src="static/images/anibal.jpg.jpg" alt="anibal" class="imagenes-perfil-mini">
+                    <span>Anibal</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
